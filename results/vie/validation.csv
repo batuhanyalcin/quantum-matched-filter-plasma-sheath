@@ -1,0 +1,10 @@
+material,eps,m,cells_per_lambda,rel_far_field_error,gmres_iters
+lossy dielectric 4+0.4i,(4+0.4j),32,9.1,0.09808332838913096,132
+lossy dielectric 4+0.4i,(4+0.4j),64,18.3,0.040998354955549925,136
+lossy dielectric 4+0.4i,(4+0.4j),128,36.5,0.006399234923138369,136
+"overdense plasma (fp=12 GHz, nu=5e9)",(-0.431+0.114j),32,9.1,0.06301628383543027,46
+"overdense plasma (fp=12 GHz, nu=5e9)",(-0.431+0.114j),64,18.3,0.04493441724894384,46
+"overdense plasma (fp=12 GHz, nu=5e9)",(-0.431+0.114j),128,36.5,0.007931347323677763,46
+lossless dielectric 2,(2+0j),32,9.1,0.1803923661287728,72
+lossless dielectric 2,(2+0j),64,18.3,0.10375082645923638,73
+lossless dielectric 2,(2+0j),128,36.5,0.0095326328860225,74

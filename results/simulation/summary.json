@@ -1,0 +1,140 @@
+{
+  "law_max_abs_err_db": 0.3488936451967164,
+  "law_max_loss_tested_db": 3.7951272147971125,
+  "layout_f_raw_min": 0.8758928571428571,
+  "layout_f_raw_max": 0.9626785714285714,
+  "layout_f_raw_relsd": 0.02785203343454831,
+  "layout_f_m3_min": 0.9186058640480042,
+  "layout_f_m3_max": 0.9719228744506836,
+  "layout_rho2_raw_global": 0.0038563229025473035,
+  "layout_rho2_raw_perlayout": 0.0035387236856036027,
+  "layout_rho2_m3": 0.0024792040757417636,
+  "layout_loss8_raw_global": 0.023145229002592416,
+  "layout_loss8_raw_perlayout": 0.010033221336019693,
+  "layout_loss8_m3": 0.004201063019413809,
+  "stress_f_raw_min": 0.5751428571428571,
+  "stress_f_raw_max": 0.923,
+  "stress_f_raw_relsd": 0.12587564319003391,
+  "stress_f_m3_min": 0.7448471188545227,
+  "stress_f_m3_max": 0.9409469366073608,
+  "stress_rho2_raw_global": 0.025598904505786647,
+  "stress_rho2_raw_perlayout": 0.01864976257279079,
+  "stress_rho2_m3": 0.008969207113203198,
+  "stress_loss8_raw_global": 0.03788550469587726,
+  "stress_loss8_m3": -0.008619575935052026,
+  "stress_dauc8_raw": [
+    -0.0026028320312500826,
+    0.0008649218750000103
+  ],
+  "stress_dauc8_m3": [
+    -0.0008947210168839037,
+    0.001274378669261982
+  ],
+  "target_device": "fake_nighthawk",
+  "stress_device": "fake_sherbrooke",
+  "outlier": [
+    {
+      "device": "fake_nighthawk",
+      "readout": "raw",
+      "calibration": "global",
+      "rho2": 0.12086073456732786,
+      "measured_loss_db": 0.502562715989769,
+      "dauc_lo": -0.01424921874999999,
+      "dauc_hi": -0.0067560937499999895,
+      "f_mean": 0.8740446428571428,
+      "f_rel_sd": 0.22642476633167175
+    },
+    {
+      "device": "fake_nighthawk",
+      "readout": "raw",
+      "calibration": "per-layout",
+      "rho2": 0.933709700670868,
+      "measured_loss_db": 1.2801382412526587,
+      "dauc_lo": -0.038690703125,
+      "dauc_hi": -0.020253164062500034,
+      "f_mean": 0.8740446428571428,
+      "f_rel_sd": 0.22642476633167175
+    },
+    {
+      "device": "fake_nighthawk",
+      "readout": "M3",
+      "calibration": "global",
+      "rho2": 0.7793701766639226,
+      "measured_loss_db": 2.8196881537192926,
+      "dauc_lo": -0.10073237109661101,
+      "dauc_hi": -0.061765271737575546,
+      "f_mean": 0.8462532162666321,
+      "f_rel_sd": 0.4352166950702667
+    },
+    {
+      "device": "fake_nighthawk",
+      "readout": "M3",
+      "calibration": "per-layout",
+      "rho2": 3.0080553744138347,
+      "measured_loss_db": 2.692695998757909,
+      "dauc_lo": -0.09322881246805192,
+      "dauc_hi": -0.05933943386554721,
+      "f_mean": 0.8462532162666321,
+      "f_rel_sd": 0.4352166950702667
+    },
+    {
+      "device": "fake_sherbrooke",
+      "readout": "raw",
+      "calibration": "global",
+      "rho2": 0.13561817847111718,
+      "measured_loss_db": 0.28400666170383904,
+      "dauc_lo": -0.00888755859374998,
+      "dauc_hi": -0.0023592382812500125,
+      "f_mean": 0.798422619047619,
+      "f_rel_sd": 0.09632354553135412
+    },
+    {
+      "device": "fake_sherbrooke",
+      "readout": "raw",
+      "calibration": "per-layout",
+      "rho2": 0.12641886970199742,
+      "measured_loss_db": 0.22103560187176896,
+      "dauc_lo": -0.007403828125000009,
+      "dauc_hi": -0.0016659960937499838,
+      "f_mean": 0.798422619047619,
+      "f_rel_sd": 0.09632354553135412
+    },
+    {
+      "device": "fake_sherbrooke",
+      "readout": "M3",
+      "calibration": "global",
+      "rho2": 0.006864929915752238,
+      "measured_loss_db": -0.010192697833646847,
+      "dauc_lo": -0.0006182871651649518,
+      "dauc_hi": 0.0010711298346518987,
+      "f_mean": 0.900763750076294,
+      "f_rel_sd": 0.03129826486110687
+    },
+    {
+      "device": "fake_sherbrooke",
+      "readout": "M3",
+      "calibration": "per-layout",
+      "rho2": 0.005931055195511254,
+      "measured_loss_db": -0.011876440120667908,
+      "dauc_lo": -0.00037040833950044704,
+      "dauc_hi": 0.0008586344075202701,
+      "f_mean": 0.900763750076294,
+      "f_rel_sd": 0.03129826486110687
+    }
+  ],
+  "outlier_fmin": {
+    "fake_nighthawk|raw": 0.21996428571428567,
+    "fake_nighthawk|M3": -0.37485456466674805,
+    "fake_sherbrooke|raw": 0.6407857142857143,
+    "fake_sherbrooke|M3": 0.8431931138038635
+  },
+  "sheath_energy_rank1_N8": 0.9225354519105986,
+  "sheath_energy_rank2_N8": 0.9928417931575588,
+  "sheath_energy_rank1_N16": 0.9217004616662134,
+  "sprt_shots_4": 105.9945,
+  "sprt_cfg_4": "d=0.05,a=0.01",
+  "fixed_shots_4": 200.0,
+  "sprt_shots_8": 80.669,
+  "sprt_cfg_8": "d=0.05,a=0.01",
+  "fixed_shots_8": 800.0
+}

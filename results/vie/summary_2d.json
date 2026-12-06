@@ -1,0 +1,23 @@
+{
+  "N8": {
+    "n_train": 80,
+    "n_test": 120,
+    "energy_rank1": 0.8051581035182287,
+    "energy_rank2": 0.9872623184546463,
+    "mismatch_nominal_vs_test_db_median": -0.9881184916234352,
+    "mismatch_nominal_vs_test_db_worst": -4.225543487317793,
+    "mismatch_bare_vs_nominal_db": -3.443989099254519
+  },
+  "N16": {
+    "n_train": 40,
+    "n_test": 60,
+    "energy_rank1": 0.797033798247941,
+    "energy_rank2": 0.9904533579500947,
+    "mismatch_nominal_vs_test_db_median": -0.9683432358333379,
+    "mismatch_nominal_vs_test_db_worst": -4.422830299470968,
+    "mismatch_bare_vs_nominal_db": -2.9920056805676287
+  },
+  "rank1_truncation_db_N8": -0.054111705599035116,
+  "rank1_truncation_db_N16": -0.06010955773759544,
+  "rank1_truncation_db_N32": -0.015404514197589004
+}

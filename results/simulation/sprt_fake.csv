@@ -1,0 +1,3 @@
+set,pfa_sprt,pd_sprt,pfa_fixed,pd_fixed,shots_h0,shots_h1,shots_fixed
+H1@4dB,0.09125,0.6025,0.08875,0.6,170.6,264.51375,4000
+H1@8dB,0.09125,0.905,0.08875,0.90125,170.6,165.9725,4000

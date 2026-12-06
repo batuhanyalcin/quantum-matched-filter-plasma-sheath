@@ -1,0 +1,20 @@
+{
+  "accounts": {
+    "account_a": {
+      "backends": [
+        "ibm_rensselaer"
+      ],
+      "instance": null
+    },
+    "account_b": {
+      "backends": [
+        "ibm_pittsburgh",
+        "ibm_boston",
+        "ibm_fez",
+        "ibm_marrakesh",
+        "ibm_kingston"
+      ],
+      "instance": null
+    }
+  }
+}

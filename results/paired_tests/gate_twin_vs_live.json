@@ -1,0 +1,9 @@
+{
+ "session": "20261114-1520_ibm_boston_n32exact",
+ "n_circuits": 48,
+ "twin_own_chains_mean": 106.0,
+ "twin_own_chains_min": 106,
+ "twin_own_chains_max": 106,
+ "twin_best_chain_mean": 106.0,
+ "live_batch_mean": 94.0
+}

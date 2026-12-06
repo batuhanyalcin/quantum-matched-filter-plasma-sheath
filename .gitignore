@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IBM Quantum account configuration (local only)
+code/ibm_accounts.json
+qiskit-ibm.json
+
+# Operating system
+.DS_Store
+Thumbs.db

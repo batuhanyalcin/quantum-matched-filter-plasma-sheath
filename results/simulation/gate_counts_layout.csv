@@ -1,0 +1,7 @@
+device,layout,exact,rank1,saving
+fake_nighthawk,free layout,60.0,40.0,0.33333333333333337
+fake_nighthawk,forced linear chain,92.0,53.0,0.42391304347826086
+fake_pittsburgh,free layout,76.0,52.0,0.3157894736842105
+fake_pittsburgh,forced linear chain,106.0,72.0,0.3207547169811321
+fake_boston,free layout,76.0,52.0,0.3157894736842105
+fake_boston,forced linear chain,106.0,72.0,0.3207547169811321

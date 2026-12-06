@@ -1,0 +1,32 @@
+{
+ "machine": {
+  "cpu": "Intel(R) Xeon(R) Processor",
+  "logical_cpus": 2,
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1"
+ },
+ "per_decision": [
+  {
+   "scale": 0.5,
+   "kR_fc": 10.47922510975841,
+   "m": 82,
+   "seconds": 2.0710560470001838,
+   "iters_max": 77
+  },
+  {
+   "scale": 1.0,
+   "kR_fc": 20.95845021951682,
+   "m": 164,
+   "seconds": 43.08207064099986,
+   "iters_max": 262
+  },
+  {
+   "scale": 1.5,
+   "kR_fc": 31.437675329275226,
+   "m": 245,
+   "seconds": 484.79360685099994,
+   "iters_max": 546
+  }
+ ]
+}
