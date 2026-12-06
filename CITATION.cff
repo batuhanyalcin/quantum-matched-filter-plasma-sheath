@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "This software and data are to be cited as shown below."
+type: software
+title: "Code and data for: Matched Filtering on Quantum Processors for Radar Detection Through Hypersonic Plasma Sheaths: Hardware Noise Limits and Fault-Tolerant Cost"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/batuhanyalcin/quantum-matched-filter-plasma-sheath"
+authors:
+  - given-names: Batuhan
+    family-names: Yalcin
+    affiliation: "Rensselaer Polytechnic Institute"
+  - given-names: Selim Bora
+    family-names: Gencoglu
+    affiliation: "University at Albany, State University of New York"
+  - given-names: Bariscan
+    family-names: Yonel
+    affiliation: "University at Albany, State University of New York"
+  - given-names: Lucy T.
+    family-names: Zhang
+    affiliation: "Rensselaer Polytechnic Institute"
+abstract: >-
+  Python code and recorded IBM Quantum measurement data for a study of the normalized
+  matched filter evaluated on quantum processors for radar detection through hypersonic
+  plasma sheaths. Included are the simulations, two hardware measurement campaigns with
+  randomized-order control and null-only runs together with their statistical analysis,
+  and a fault-tolerant cost model based on a two-dimensional volume-integral solver.
+keywords:
+  - quantum computing
+  - matched filter
+  - radar detection
+  - plasma sheath
+  - CFAR detection
+  - IBM Quantum
+  - volume integral equation
+  - fault-tolerant resource estimation

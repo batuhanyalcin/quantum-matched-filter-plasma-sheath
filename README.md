@@ -9,7 +9,7 @@ Sheaths: Hardware Noise Limits and Fault-Tolerant Cost*.
 
 ² Department of Electrical and Computer Engineering, University at Albany, State University of New York, Albany, NY, USA
 
-Corresponding author: Batuhan Yalcin (yalcib@rpi.edu)
+Contact: Batuhan Yalcin (yalcib@rpi.edu)
 
 ## Overview
 
